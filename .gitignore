@@ -1,0 +1,26 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Env
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Runtime data (CFD 1m candle store)
+backend/data/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+.gstack/
+.kombai
